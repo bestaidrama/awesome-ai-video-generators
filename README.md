@@ -102,6 +102,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Morphic](https://morphic.com/) — AI video and image studio with Canvas, Copilot chat and Compose timeline plus ready-made workflows (e.g., short film creator, storyboard) that reuse characters across scenes and multiple models.
 - [Saga](https://www.createsagas.com/) — AI screenwriting and filmmaking app covering plotting, character development, screenplay formatting, a TV-series episode planner, AI storyboards, previs clips and a video editor.
 - [ScreenWeaver](https://www.screenweaver.ai/) — Screenwriting workspace in open beta that generates storyboards from the script and is adding Seedance-based video generation to produce films, series, commercials and animation.
+- [Script Artisan AI](https://scriptartisan.com/) — Writes a full screenplay from one prompt for a film, TV series or play, then renders it as a 1-minute to 1-hour film; starts with 10 free credits ([pricing](https://scriptartisan.com/pricing)).
 - [Utopai PAI](https://www.utopaistudios.com/) — Cinematic storytelling engine from Utopai Studios for narrative video with continuity across scenes and a Story Agent.
 - [Utopai Studios PAI](https://www.utopaistudios.com/en/pai) — Cinematic storytelling engine from AI studio Utopai that breaks a story into a production plan, builds persistent character/location references, generates shots and clips with dialogue, and offers guided and canvas modes.
 
