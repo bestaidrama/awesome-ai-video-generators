@@ -107,6 +107,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 
 ### Video models and platforms
 
+- [RemoveBackgroundFromVideo Green Screen Remover](https://removebackgroundfromvideo.org/green-screen-remover) - Online AI video and green screen background remover with alpha channel export.
 - [Adobe Firefly](https://firefly.adobe.com/) — Adobe's generative image and video tools, integrated with Creative Cloud.
 - [D-ID](https://www.d-id.com/) — Talking-avatar and video agent platform, with an API.
 - [Genmo](https://www.genmo.ai/) — Video generation service from the makers of the open-weight Mochi model.
