@@ -85,6 +85,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Revid AI Movie Maker](https://www.revid.ai/tools/ai-movie-maker) — Short-form video creation and publishing platform whose AI movie maker writes a scene script from a prompt and generates a narrated cinematic video with voices.
 - [Runway](https://runwayml.com/) — AI image and video platform with its own Gen-4.5 / Aleph models plus third-party models, an agentic creative collaborator and project workspaces.
 - [SkyReels](https://www.skyreels.ai/) — AI video generation platform built around the SkyReels V4 model with multimodal references and audio-synchronised clips; earlier marketed as an AI short-drama platform.
+- [Step Into Scene (AI Meme Video Generator)](https://stepintoscene.com/ai-meme-video-generator) — Browser-based AI short-form video creator with preset meme, product, and scene templates for turning photos and prompts into vertical clips.
 - [Vidu (Q3 for comic dramas / short series)](https://www.vidu.com/vidu-q3) — Vidu Q3 video model generating up to 16-second clips with native dialogue and audio, positioned for comic dramas, films and short series.
 - [Vivideo AI Movie Generator](https://vivideo.ai/solutions/ai-movie-generator) — Multi-model AI video platform whose movie generator turns a logline or script into a scene plan and assembles a multi-scene film with narration, music and titles.
 
