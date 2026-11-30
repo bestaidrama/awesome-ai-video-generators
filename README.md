@@ -133,6 +133,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Katalist](https://www.katalist.ai/) — Script-to-storyboard-to-video platform with consistent characters and Premiere Pro export, now marketed mainly to performance-marketing teams for ad variants and product swaps.
 - [KomikoAI](https://komiko.app/) — Anime-focused creation suite for original characters, AI comics and animation videos, with series and interactive story formats.
 - [LlamaGen (Comic to Video)](https://llamagen.ai/comic-to-video) — AI comic, manga and webtoon platform with a comic-to-video tool that animates finished panels into teasers and short scenes.
+- [Make Me Rap](https://makemerap.com/) — Browser-based AI rap music video generator that turns a single portrait photo and custom lyrics or topic into a beat-synced, lip-synced hip-hop performance clip.
 - [Moonvalley Marey](https://www.moonvalley.com/marey) — AI video model and app (Marey) trained on licensed footage, offering text- and image-to-video with camera, motion, pose and keyframe controls, marketed to filmmakers, studios and agencies.
 - [Storyboarder.ai](https://www.storyboarder.ai/) — Pre-production tool that turns an uploaded script into a shot list, storyboard frames with consistent characters, 3D camera-angle reframing and animatics, with short image-to-video clips.
 
