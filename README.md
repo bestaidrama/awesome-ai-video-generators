@@ -113,6 +113,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Hailuo AI (MiniMax)](https://hailuoai.video/) — MiniMax's video generation service built on its Hailuo models, with an API.
 - [Kling AI](https://klingai.com/) — Kuaishou's video generation models and app: text-to-video, image-to-video, lip sync, a developer API.
 - [Leonardo.Ai](https://leonardo.ai/) — Image generation platform with a Motion feature for animating images into short clips.
+- [Magi2Online](https://magi2online.com/) — Independent pay-as-you-go browser studio and free no-signup prompt builder for Sand AI's MAGI-2 (480B) model, generating 4–30s 1080p clips with synchronized native dialogue and Foley audio.
 - [Midjourney](https://www.midjourney.com/) — Image generation service that added video generation from its images in 2025.
 - [Pika](https://pika.art/) — Pika Labs' text- and image-to-video app with in-video effects and editing.
 - [PixVerse](https://pixverse.ai/) — Text- and image-to-video app and API with effects templates.
