@@ -34,6 +34,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [AniShort (global)](https://global.anishort.ai/) — Node-based infinite-canvas collaboration platform for AI film and TV drama production with storyboard, 3D director, review and team features.
 - [Arcloop](https://arcloop.ai/) — AI storytelling engine that turns a premise or script into vertical drama and anime episodes with consistent characters, voices and subtitles.
 - [AutoWeeb](https://autoweeb.com/) — AI anime production tool for designing character sheets, writing scene-by-scene storyboards and animating shots with Seedance into anime shorts, episodes and series.
+- [Blubiu](https://blubiu.ai/) — AI animation and anime video generator for solo creators that saves reusable character turnaround sheets, props and scenes and animates multi-shot stories across 13 video models (Seedance 2.0/2.5, Kling 4.0, Veo 3.1, Wan 3.0, MiniMax H3) via a Story Agent or node canvas.
 - [character.app](https://www.character.app/) — Show-making app that builds a world and cast once and generates episodes in 2D, 3D or live-action styles with a Director agent.
 - [Crano AI](https://crano.ai/ai-short-drama-generator) — AI image and video site with a short drama workflow for cast images, scene setup, clips and voiceover, aimed at recurring episodes.
 - [DirectStudio AI](https://directstudio.ai/) — Chat-driven video agent that writes a script, generates storyboards and renders micro dramas, short films and ads with consistent cast and locations.
