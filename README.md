@@ -70,6 +70,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Revid AI](https://www.revid.ai/) — Text/URL-to-video generator for short-form and multi-minute faceless videos, including manga-style story videos and an animated series showcase.
 - [Story.com](https://www.story.com/) — AI movie maker and video editor with a movie agent that turns a prompt or script into short films, storybooks and storyboards.
 - [SwipeStory](https://www.swipestory.click/) — Faceless story video generator that produces and auto-publishes niche story series for TikTok, Instagram and YouTube.
+- [VibeProductions](https://vibeproductions.app/) — AI drama maker that turns a one-line premise into a finished vertical (9:16) micro-drama episode with script, consistent cast, sets, storyboard, voices and captions, live action or anime; also has an MCP server for AI agents.
 - [TaleTok](https://taletok.io/) — Faceless YouTube automation service that generates and posts narrated story videos (e.g. Reddit stories) daily.
 
 ### General video with a story layer
