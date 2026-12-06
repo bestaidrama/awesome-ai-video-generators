@@ -71,6 +71,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Story.com](https://www.story.com/) — AI movie maker and video editor with a movie agent that turns a prompt or script into short films, storybooks and storyboards.
 - [SwipeStory](https://www.swipestory.click/) — Faceless story video generator that produces and auto-publishes niche story series for TikTok, Instagram and YouTube.
 - [TaleTok](https://taletok.io/) — Faceless YouTube automation service that generates and posts narrated story videos (e.g. Reddit stories) daily.
+- [ViewGum](https://viewgum.com/) — AI short video editor that turns a typed topic into a finished narrated 9:16 short (script, voice, captions and sound) in story, explainer and business formats, then changes it on a timeline or by asking.
 
 ### General video with a story layer
 
