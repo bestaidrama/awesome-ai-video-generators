@@ -124,6 +124,8 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 
 ### Comics, animation and other
 
+- **[AnimatePicture](https://animatepicture.net/video-to-live-photo)** — Browser-based Video to Live Photo & AI photo animator that converts MP4 clips and static images into real Apple Live Photos and Android Motion Photos with zero install.
+
 - [AI Drama Production Studio (dreamaishort.com)](https://dreamaishort.com/) — Done-for-you AI drama production service that scripts, casts, voices and edits AI drama series for TikTok and Shorts, priced per finished minute.
 - [Anifusion](https://anifusion.ai/) — AI manga and webtoon creator with panel layouts, characters and speech bubbles plus an animator that turns images into short video.
 - [Autodesk Flow Studio (formerly Wonder Studio)](https://flowstudio.autodesk.com/) — Autodesk cloud tool that uses AI for motion capture, camera tracking and character animation to place CG characters into live-action footage and export editable 3D scenes.
