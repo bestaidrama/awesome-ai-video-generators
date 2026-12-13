@@ -120,6 +120,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Sora (OpenAI)](https://openai.com/sora/) — OpenAI's video generation model and app.
 - [Synthesia](https://www.synthesia.io/) — Avatar-presenter video platform for training and corporate video, with AI dubbing.
 - [Veo (Google DeepMind)](https://deepmind.google/models/veo/) — Google's video generation models, available in Flow, Gemini and the Gemini API.
+- [VideoBase](https://videobase.app/) — Multi-model web studio offering text-to-video and image-to-video generation across Kling 4.0, Veo 3.1 Lite, Wan 3.0 Prime, Seedance 2.5, MiniMax H3, Luma Ray 3.2, PixVerse V6 Max and FLUX on one-time credit packs, plus free browser video tools.
 - [Wan (Alibaba)](https://wan.video/) — Alibaba's Wan video models: hosted at wan.video, sold by the second through Model Studio, with open weights for earlier versions.
 
 ### Comics, animation and other
