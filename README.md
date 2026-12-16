@@ -111,6 +111,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [D-ID](https://www.d-id.com/) — Talking-avatar and video agent platform, with an API.
 - [Genmo](https://www.genmo.ai/) — Video generation service from the makers of the open-weight Mochi model.
 - [Hailuo AI (MiniMax)](https://hailuoai.video/) — MiniMax's video generation service built on its Hailuo models, with an API.
+- [KeyCine](https://keycine.com/) — Multi-model browser AI video studio running 12 named engines (HappyWan, Kling 4.5 Preview/4.0/3.0, Google Veo 3.1 Fast & Lite, Seedance 2.5/2.0, Wan 3.0/2.6, Vidu Q3 Turbo, and Hailuo 3 Max) with Start + End Frame control, side-by-side A/B compare, Private-by-Default storage, and 180-day one-time credit packs.
 - [Kling AI](https://klingai.com/) — Kuaishou's video generation models and app: text-to-video, image-to-video, lip sync, a developer API.
 - [Leonardo.Ai](https://leonardo.ai/) — Image generation platform with a Motion feature for animating images into short clips.
 - [Midjourney](https://www.midjourney.com/) — Image generation service that added video generation from its images in 2025.
