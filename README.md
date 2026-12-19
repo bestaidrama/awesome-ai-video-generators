@@ -81,6 +81,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 - [Luma (Dream Machine / Luma Agents)](https://lumalabs.ai/) — Luma's creative-agent platform with its Ray3.2 video and Uni-1 image models plus third-party models, used for VFX, ads, animation and storyboards.
 - [LumeFlow AI](https://www.lumeflow.ai/) — Multi-model AI image and video generator with an AI story tool that expands a prompt into a script and long-form story video.
 - [Medeo](https://www.medeo.app/) — Chat-based AI video maker with multi-model generation, character identity lock and 16:9/9:16 export.
+- [Muse AI Video](https://museaivideo.app/) — Web studio built around Meta Muse Video 2 and Muse Image 2 for 4–30 second 720p clips with native synchronized speech, foley, and music, plus multi-model routing (Veo 3.1, Seedance 2.5, Wan 3.0, Kling 3.0, MiniMax H3) and four free no-login browser prep tools (per [pricing](https://museaivideo.app/pricing)).
 - [Pixmax](https://www.pixmax.ai/) — Multi-model AI canvas for images, ads and short videos with reusable characters and multi-episode storyboard management.
 - [Revid AI Movie Maker](https://www.revid.ai/tools/ai-movie-maker) — Short-form video creation and publishing platform whose AI movie maker writes a scene script from a prompt and generates a narrated cinematic video with voices.
 - [Runway](https://runwayml.com/) — AI image and video platform with its own Gen-4.5 / Aleph models plus third-party models, an agentic creative collaborator and project workspaces.
