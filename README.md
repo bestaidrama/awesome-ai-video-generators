@@ -60,6 +60,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 
 ### Story and faceless video
 
+- [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) — Turns a written brief and reference assets into a narrated video and can revise a prior cut by [task ID](https://docs.acedata.cloud/en/guides/maestro/maestro_videos).
 - [AutoFaceless.ai](https://autofaceless.ai/) — Faceless channel automation that creates and posts topic-based video series daily; landing page directs to a waitlist.
 - [Crreo AI](https://www.crreo.ai/) — Script-to-video maker for 1 to 30-minute narrated videos with recurring characters, voice control and music, marketed for micro-dramas among other formats.
 - [Elser AI](https://www.elser.ai/anime) — AI anime and movie generator that turns a story idea or script into styled animated shorts, drama episodes and trailers with voiceover.
