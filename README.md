@@ -74,6 +74,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 
 ### General video with a story layer
 
+- [aivd.ai](https://aivd.ai/) — Multi-model AI video, image and audio workspace (Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan, Wan 3.0 and 60+ models) with a creative canvas, video agent and one-time pay-as-you-go credit packs starting at $4.9 with per-second pricing.
 - [CrePal](https://crepal.ai/) — Chat-based AI video agent ('AI Director') that writes the script, generates images and assembles videos, with mini-apps for AI stories, music videos, ads and explainers.
 - [Flixly](https://www.flixly.ai/) — Pay-as-you-go aggregator of 117 image, video and audio models with creator tools, including a series generator that builds anime episodes scene by scene with character consistency.
 - [Flova AI](https://www.flova.ai/en/) — Agent-based video creation platform that plans scripts and storyboards and generates image, video and audio into a timeline, used for shorts, serialized stories and micro-dramas.
