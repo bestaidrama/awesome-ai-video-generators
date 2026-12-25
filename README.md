@@ -92,6 +92,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 
 - [Cinemagiq](https://cinemagiq.com/) — Collaborative workspace for AI story production covering screenplay writing, storyboards, animatics, multi-model shot generation, asset management and review for creators and studios.
 - [Flick](https://flick.art/) — Node-canvas AI filmmaking studio where scripts, scenes, characters and shots are organised as connected nodes and generated across multiple hosted models with character references.
+- [Filmmaker Cockpit Lite](https://github.com/iigstudios/filmmaker-cockpit-lite) — Open-source dashboard skeleton for independent filmmakers and small studios that shows episodes, audience funnel, revenue, community, and upcoming deployments on one page fed by a JSON snapshot file.
 - [Frameo.AI](https://frameo.ai/) — Chat-driven, node-based canvas for producing films, micro-dramas, ads and social video from script to final cut, holding characters, voices and styles consistent across scenes and episodes.
 - [Google Flow](https://labs.google/fx/tools/flow) — Google's AI filmmaking tool built around Veo for creating clips and assembling them into scenes and stories with consistent elements.
 - [Higgsfield Cinema Studio / AI Movie Maker](https://higgsfield.ai/cinematic-video-generator) — Multi-model AI video platform whose Cinema Studio and AI Movie Maker turn a script, treatment or one-line idea into a storyboarded, scene-by-scene film with a reusable AI cast, music and lip-synced dialogue.
