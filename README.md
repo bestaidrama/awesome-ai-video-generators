@@ -108,6 +108,7 @@ Tools whose input is a script, a novel or a story idea and whose output is episo
 ### Video models and platforms
 
 - [Adobe Firefly](https://firefly.adobe.com/) — Adobe's generative image and video tools, integrated with Creative Cloud.
+- [AIVD](https://aivd.ai/) — Multi-model AI video, image and audio workspace sharing one credit balance across Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan, Wan 3.0 and MAGI-2, with one-time credit packs and automatic refunds on failed runs.
 - [D-ID](https://www.d-id.com/) — Talking-avatar and video agent platform, with an API.
 - [Genmo](https://www.genmo.ai/) — Video generation service from the makers of the open-weight Mochi model.
 - [Hailuo AI (MiniMax)](https://hailuoai.video/) — MiniMax's video generation service built on its Hailuo models, with an API.
